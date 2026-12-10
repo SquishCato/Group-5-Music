@@ -75,5 +75,5 @@ The notebook was run with TensorFlow 2.17 on CPU. It reads `features_3_sec.csv` 
 |-------|--------|
 | Baseline and shared evaluation protocol | Vivyana Swedowski |
 | Gradient Boosting | Vivyana Swedowski |
-| Transfer learning | Max |
+| Transfer learning | Max Barty |
 | Deep neural network | Felix Kimeu |
